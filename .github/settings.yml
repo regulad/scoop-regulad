@@ -5,9 +5,7 @@ _extends: .github
 
 repository:
   name: scoop-regulad
-  description: >-
-    Scoop bucket for Windows with manifests for nssm, retry, tinyxnb and
-    decomp-toolkit (dtk)
+  description: Scoop bucket for Windows
   homepage: ""
   private: false
   # Topics: comma-and-space separated string, NOT a YAML list.
